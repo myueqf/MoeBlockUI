@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "moeblockui",
+  "version": "${version}",
+  "name": "MoeBlockUI",
+  "description": "QAQ",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/moeblockui/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "io.github.myueqf.MoeBlockUI.main"
+    ]
+  },
+  "mixins": [
+    "moeblockui.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
